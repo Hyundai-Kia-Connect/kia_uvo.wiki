@@ -69,7 +69,7 @@ vehicle_name: SORENTO (UMA) SXL (BROWN NAPPA
 friendly_name: Sorento Data
 ```
 
-# EU EV
+# EU EV 2019 NIRO
 
 ```JSON
 {
