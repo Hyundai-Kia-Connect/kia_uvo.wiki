@@ -3,7 +3,7 @@ A collection of example datasets for development purposes.
 # Canadian ICE, 2019 Kia Sorento SXL
 
 
-`vehicle_data:
+vehicle_data:
   vehicleStatus:
     lastStatusDate: '20211111203748'
     airCtrlOn: false
@@ -63,4 +63,4 @@ A collection of example datasets for development purposes.
       value: 0
       unit: 0
 vehicle_name: SORENTO (UMA) SXL (BROWN NAPPA
-friendly_name: Sorento Data`
+friendly_name: Sorento Data
